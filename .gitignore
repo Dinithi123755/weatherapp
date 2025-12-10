@@ -40,7 +40,6 @@ web/canvaskit.js
 windows/flutter/generated_plugins.cmake
 windows/flutter/generated_plugin_registry.cc
 windows/flutter/generated_plugin_registry.h
-windows/flutter/generated_plugins.cmake
 
 # Linux
 linux/flutter/generated_plugins.cmake
