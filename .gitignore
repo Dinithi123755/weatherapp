@@ -1,0 +1,73 @@
+# Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+/build/
+pubspec.lock
+
+# iOS/macOS
+ios/.symlinks/
+ios/.generated/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Flutter/Generated.xcconfig
+ios/Flutter/ephemeral/
+ios/Pods/
+ios/Podfile.lock
+macos/Flutter/Flutter-Release.xcconfig
+macos/Flutter/GeneratedPluginRegistrant.swift
+macos/Pods/
+macos/Podfile.lock
+
+# Android
+android/.gradle
+android/captures/
+android/gradlew
+android/gradlew.bat
+android/local.properties
+android/**/GeneratedPluginRegistrant.java
+
+# Web
+web/.dart_tool/
+web/canvaskit/
+web/canvaskit.wasm
+web/canvaskit.js
+
+# Windows
+windows/flutter/generated_plugins.cmake
+windows/flutter/generated_plugin_registry.cc
+windows/flutter/generated_plugin_registry.h
+windows/flutter/generated_plugins.cmake
+
+# Linux
+linux/flutter/generated_plugins.cmake
+linux/flutter/generated_plugin_registry.cc
+linux/flutter/generated_plugin_registry.h
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# IDEs
+*.iml
+*.iws
+*.ipr
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Test
+coverage/
+
+# Misc
+*.log
+.env
+.env.*
